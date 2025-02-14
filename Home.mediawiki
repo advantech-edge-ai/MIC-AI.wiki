@@ -1,9 +1,8 @@
 Welcome to the MIC-AI wiki!
 
-What's Jetpack BSP?
+BSP Support:
 
-What can be find in Advantech BSP folder?
+Advantech provided compatible BSP for each Model. Please find BSP you need.
 
-Jetpack BSP installation concept:
+TBD:
 
-Support Model:
