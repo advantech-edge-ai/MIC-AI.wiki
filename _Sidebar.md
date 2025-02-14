@@ -2,4 +2,4 @@
 
 * [MIC-733]
   * [MIC-733-AO5A1](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90733%E2%80%90AO5A1-BSP-Support)
-  * [MIC-733-AO6A1]
+  * [MIC-733-AO6A1](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90733%E2%80%90AO6A1-BSP-Support)
