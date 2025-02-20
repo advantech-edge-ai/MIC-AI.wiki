@@ -1,7 +1,7 @@
-What's Jetpack BSP?
+## What's Jetpack BSP?
 
-What can be find in Advantech BSP folder?
+## What can be find in Advantech BSP folder?
 
-Jetpack BSP installation concept:
+## Jetpack BSP installation concept:
 
-Support Model:
+## Support Jetpack Version:
