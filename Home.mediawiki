@@ -10,8 +10,6 @@ Advantech AI Edge Solutions – MIC Jetson series, powered by full NVIDIA® Jets
 
 - [AI Developer Kit, Solution Kit & Peripheral](https://www.advantech.com/en/products/ai-developer-kit-solution-kit--peripheral/sub_d843578f-4f6f-41b1-aa5a-fdfdbdcd7d2b)
 - [AI Computer Systems](https://www.advantech.com/en/products/ai-computer-systems/sub_965e4edb-fb98-429e-89ed-9a0a8435a7be)
-- [AI Rugged System & AI NVR](https://www.advantech.com/en/products/ai-rugged-system-ai-nvr-/sub_7514cce2-46ae-4b55-ac6d-b9698a6fb448)
-- [AI Camera](https://www.advantech.com/en/products/ai-camera/sub_ce666c81-b9fc-4675-b7aa-0c16ce758636)
 - [AI IGX System](https://www.advantech.com/en/products/ai-igx-system/sub_f5ae6d7f-14c2-4c4d-b027-448808aba483)
 
 BSP Support:
