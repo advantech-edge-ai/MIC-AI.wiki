@@ -1,20 +1,16 @@
 Welcome to the MIC-AI wiki!
 
-# Advantech MIC-AI Product Series
+Advantech MIC-AI Product Series
 
 Advantech AI Edge Solutions – MIC Jetson series, powered by full NVIDIA® Jetson™ platform, which gets all the performance of a GPU workstation in an embedded module.Featuring strict validation to ensure thermal, mechanical, and electrical compatibility, plus industrial-grade anti-vibration, high temperature operation capabilities, and modular, compact-sized design, Advantech’s MIC Jetson series are perfect hardware platforms for the surveillance, transportation, and manufacturing sectors.
 
-![](https://advcloudfiles.advantech.com/cms/b57dfa32-3b50-46fc-8930-6475dd67fd3e/Content/og.jpg)
+![ ](https://advcloudfiles.advantech.com/cms/b57dfa32-3b50-46fc-8930-6475dd67fd3e/Content/og.jpg)
 
-## Visit MIC-AI Product Series
-
-- [AI Developer Kit, Solution Kit & Peripheral](https://www.advantech.com/en/products/ai-developer-kit-solution-kit--peripheral/sub_d843578f-4f6f-41b1-aa5a-fdfdbdcd7d2b)
-- [AI Computer Systems](https://www.advantech.com/en/products/ai-computer-systems/sub_965e4edb-fb98-429e-89ed-9a0a8435a7be)
-- [AI IGX System](https://www.advantech.com/en/products/ai-igx-system/sub_f5ae6d7f-14c2-4c4d-b027-448808aba483)
+Introduction:
 
 BSP Support:
 
-Advantech provided compatible BSP for each Model. Please find BSP you need.
+Advantech provided compatible BSP for each Model. Please help use compatiable BSP for your model.
 
 TBD:
 
