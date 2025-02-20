@@ -1,5 +1,3 @@
-# Welcome to the MIC-AI wiki!
-
 ## Advantech MIC-AI Product Series
 
 Advantech AI Edge Solutions – MIC Jetson series, powered by full NVIDIA® Jetson™ platform, which gets all the performance of a GPU workstation in an embedded module.Featuring strict validation to ensure thermal, mechanical, and electrical compatibility, plus industrial-grade anti-vibration, high temperature operation capabilities, and modular, compact-sized design, Advantech’s MIC Jetson series are perfect hardware platforms for the surveillance, transportation, and manufacturing sectors.
