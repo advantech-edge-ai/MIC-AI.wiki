@@ -4,7 +4,7 @@ Advantech AI Edge Solutions – MIC Jetson series, powered by full NVIDIA® Jets
 
 ![micdevice](https://advcloudfiles.advantech.com/cms/b57dfa32-3b50-46fc-8930-6475dd67fd3e/Content/og.jpg)
 
-## What info can be found?
+## 📌 What info can be found?
 
 ### [BSP Support](https://github.com/advantech-edge-ai/MIC-AI/wiki/What%E2%80%90is%E2%80%90BSP):
 
