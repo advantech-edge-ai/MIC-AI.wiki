@@ -3,7 +3,8 @@
 ## What can be found in Advantech BSP folder?
 
 ## Jetpack BSP installation concept:
-![flash_Concept](https://github.com/user-attachments/assets/cc8e7e45-2b42-480d-bdc0-75ecfb713ccd)
+![Flash_Concept](https://github.com/user-attachments/assets/23a6e4c7-fc2c-437a-90e4-42d7dd9c2c9f)
+
 
 
 ## Support Jetpack Version:
