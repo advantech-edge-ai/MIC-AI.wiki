@@ -4,7 +4,7 @@ A Board Support Package (BSP) with bootloader, Linux kernel, Ubuntu desktop envi
 
 ## What can be found in Advantech BSP folder?
 * **BSP File**: It's packaged files and compressed as tbz2 file. The main contents will include Advantech modifications based on NVIDIA BSP version.
-* **Md5Sum File**: the check num for tbz2 BSP file.
+* **Md5 Check Sum File**: the check num for tbz2 BSP file.
 *  **SOP File**: It's a guideline can introduce BSP flash environment settings and detail flash steps. 
 
 ## Jetpack BSP installation concept:
