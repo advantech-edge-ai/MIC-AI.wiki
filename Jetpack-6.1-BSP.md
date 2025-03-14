@@ -1,3 +1,6 @@
+### Note: 
+Before you used BSP, please help check correct model name! Each MIC Edge AI model needs to use its compatible BSP.
+
 | Model | BSP |
 |:----:|:----:|
 | MIC-733-AO5A1 | [MIC-733AO_Orin_6.1_V1.0.1_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90733AO_Orin_6.1_V1.0.1_SDK) |
