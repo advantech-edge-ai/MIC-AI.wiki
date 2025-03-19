@@ -6,7 +6,7 @@ Advantech AI Edge Solutions – MIC Jetson series, powered by full NVIDIA® Jets
 
 ## 📌 What info can be found in the Wiki?
 
-### [BSP Support](https://github.com/advantech-edge-ai/MIC-AI/wiki/What%E2%80%90is%E2%80%90BSP):
+### [BSP Support](https://github.com/advantech-edge-ai/MIC-AI/wiki/BSP-Support):
 
 Advantech MIC Edge AI series have its own carrier board design, so compatible BSP installed to each MIC Edge AI product is necessary.
 We provided provided different BSP versions for each Model. Please help navigate and check the section, then find the version you need. 
