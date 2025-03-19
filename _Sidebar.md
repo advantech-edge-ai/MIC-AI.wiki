@@ -6,6 +6,5 @@
   * [Jetpack 6.0]
   * [Jetpack 5.1.3]  
   * [Jetpack 5.1.2]
-  * [Jetpack 5.1]
 * [DIO]
 * [Install]
