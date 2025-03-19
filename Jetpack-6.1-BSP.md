@@ -5,4 +5,4 @@ Before you used BSP, please help check correct model name! Each MIC Edge AI mode
 |:----:|:----:|
 | MIC-733-AO5A1 | [MIC-733AO_Orin_6.1_V1.0.1_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90733AO_Orin_6.1_V1.0.1_SDK) |
 | MIC-733-AO6A1 | [MIC-733AO_64G_Orin_6.1_V1.0.0_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90733AO_64G_Orin_6.1_V1.0.0_SDK) |
-| MIC-713(S)-OX4A1 | [MIC-713_OrinNX_6.1.0_V1.0.0_SDK]() |
+| MIC-713(S)-OX4A1 | [MIC-713_OrinNX_6.1.0_V1.0.0_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90713_OrinNX_6.1.0_V1.0.0_SDK) |
