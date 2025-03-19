@@ -9,3 +9,4 @@
 | MIC-713(S)-OX4A1 | [MIC-713_OrinNX_6.1.0_V1.0.0_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90713_OrinNX_6.1.0_V1.0.0_SDK) |
 | MIC-713(S)-OX3A1 | [TBD] |
 | MIC-711(D)-OX4A1 | [MIC-711_OrinNX_6.1.0_V1.0.0_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90711_OrinNX_6.1.0_V1.0.0_SDK) |
+| MIC-711(D)-OX3A1 | [MIC-711_8GB_OrinNX_6.1.0_V1.0.0_SDK]() |
