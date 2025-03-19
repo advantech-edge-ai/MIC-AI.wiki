@@ -1,5 +1,6 @@
 ### Note: 
-Before you used BSP, please help check correct model name! Each MIC Edge AI model needs to use its compatible BSP.
+**Before you used BSP, please help check correct model name!**
+**Each MIC Edge AI model needs to use its compatible BSP.**
 
 | Model | BSP |
 |:----:|:----:|
