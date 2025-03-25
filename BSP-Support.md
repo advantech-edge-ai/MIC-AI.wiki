@@ -23,6 +23,7 @@ A Board Support Package (BSP) with bootloader, Linux kernel, Ubuntu desktop envi
    You can get the code after executing the command, then please help check with compatible md5sum file, as "MIC-733AO_Orin_6.1_V1.0.1_SDK.md5sum".  
   
 3. Next, please help follow SOP to set MIC Edge AI device to Recovery mode, and check state by command **`$lsusb`**  
+     
    **Please help check you see the compatible strings(0955:XXXX) as SOP mentioned.**  
   
 4. Prepare to extract BSP file:  
@@ -32,7 +33,9 @@ A Board Support Package (BSP) with bootloader, Linux kernel, Ubuntu desktop envi
    Besides extracting command, there are also **"Notes"** mentioned in SOP can help flash BSP properly.  
   
 5. Flash command to do flash:  
+     
    When using flash command, please note the lanes after you copy from the file.  
+     
    Flash command needs to keep one line, and please help check correct "space" and sign, as "--".  
 
 ## Support Jetpack Version:
