@@ -3,6 +3,6 @@
 * [BSP Support](https://github.com/advantech-edge-ai/MIC-AI/wiki/BSP-Support)
   * [Jetpack 6.2]
   * [Jetpack 6.1](https://github.com/advantech-edge-ai/MIC-AI/wiki/Jetpack-6.1-BSP)
-  * [Jetpack 6.0]
+  * [Jetpack 6.0](https://github.com/advantech-edge-ai/MIC-AI/wiki/Jetpack-6.0-BSP)
   * [Jetpack 5.1.3]  
   * [Jetpack 5.1.2]
