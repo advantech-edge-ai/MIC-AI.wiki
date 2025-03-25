@@ -13,7 +13,8 @@ A Board Support Package (BSP) with bootloader, Linux kernel, Ubuntu desktop envi
 ![Flash_Concept](https://github.com/user-attachments/assets/23a6e4c7-fc2c-437a-90e4-42d7dd9c2c9f)
 
 1. Please help check your MIC Edge AI model name, then navigate and download compatible SOP document, md5sum file and BSP file.  
-**Please help check SOP to set necessary host PC environment first.**  
+  
+   **Please help check SOP to set necessary host PC environment first.**  
 
 2. After downloading Advantech BSP file to host pc, we recommended to check md5 checksum for the BSP file.  
   
