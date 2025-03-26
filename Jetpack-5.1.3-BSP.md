@@ -5,5 +5,5 @@
 
 | Model | BSP |
 |:----:|:----:|
-| MIC-730AI | [MIC-733AO_Orin_6.0_V1.0.5_SDK] |
+| MIC-730AI | [MIC-730AI_Xavier_5.1.3_V1.0.3_SDK] |
 | MIC-710AILX | [MIC-733AO_64G_Orin_6.0_V1.0.6_SDK] |
