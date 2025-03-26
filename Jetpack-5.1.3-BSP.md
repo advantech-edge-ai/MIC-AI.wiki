@@ -6,4 +6,4 @@
 | Model | BSP |
 |:----:|:----:|
 | MIC-730AI | [MIC-730AI_Xavier_5.1.3_V1.0.3_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90730AI_Xavier_5.1.3_V1.0.3_SDK) |
-| MIC-710AILX | [MIC-710AILX_NX_5.1.3_V1.0.4_SDK] |
+| MIC-710AILX | [MIC-710AILX_NX_5.1.3_V1.0.4_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90710AILX_NX_5.1.3_V1.0.4_SDK) |
