@@ -16,4 +16,4 @@
 | MIC-711(D)-ON3A1 | [MIC-711ON_8G_OrinNano_5.1.2_V1.0.1_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90711ON_8G_OrinNano_5.1.2_V1.0.1_SDK) |
 | MIC-711(D)-ON2A1 | [MIC-711ON_OrinNano_5.1.2_V1.0.1_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90711ON_OrinNano_5.1.2_V1.0.1_SDK) |
 | MIC-715-OX4A1 | [MIC-715OX_OrinNX_5.1.2_V1.0.10_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90715OX_OrinNX_5.1.2_V1.0.10_SDK) |
-| MIC-710AIX | [TBD] |
+| MIC-710AIX | [MIC-710AIX_NX_5.1.2_V1.0.8_SDK] |
