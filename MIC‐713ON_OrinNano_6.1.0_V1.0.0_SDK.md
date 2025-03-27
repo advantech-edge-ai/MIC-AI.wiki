@@ -7,4 +7,4 @@
 * [MIC-713ON_OrinNano_6.1.0_V1.0.0_SDK.md5sum](https://www.dropbox.com/scl/fo/dr6zcn9vfq8eokdh9uug0/ANMyH9OJwwA-4Fn-67Nw0do/MIC-713%28S%29-ON/MIC-713%28S%29-ON2A1/MIC-713ON_OrinNano_6.1.0_V1.0.0_SDK/MIC-713ON_OrinNano_6.1.0_V1.0.0_SDK.md5sum?rlkey=css95k1m3b0698nn4wrvwisva&dl=0)
 
 **SOP File:**
-* [How to Flash on NVMe](https://www.dropbox.com/scl/fo/dr6zcn9vfq8eokdh9uug0/ACS6IwDnJ_FcLTt3F7EU_vA/MIC-713%28S%29-ON/MIC-713%28S%29-ON2A1/MIC-713ON_OrinNano_6.1.0_V1.0.0_SDK/MIC-713%28S%29_Flash_SOP.pdf?rlkey=css95k1m3b0698nn4wrvwisva&dl=0)
+* [How to Flash on NVMe](https://www.dropbox.com/scl/fo/dr6zcn9vfq8eokdh9uug0/AC10VPOBYPh_KIUWyPLKlFg/MIC-713%28S%29-ON/MIC-713%28S%29-ON2A1/MIC-713ON_OrinNano_6.1.0_V1.0.0_SDK/MIC-713%28S%29-ON_Flash_SOP.pdf?rlkey=css95k1m3b0698nn4wrvwisva&dl=0)
