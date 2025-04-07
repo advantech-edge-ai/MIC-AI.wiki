@@ -5,7 +5,7 @@
 
 | Model | BSP |
 |:----:|:----:|
-| MIC-713(S)-OX4B2 | [MIC-713_OrinNX_6.2.0_V1.0.0_SDK] |
+| MIC-713(S)-OX4B2 | [MIC-713_OrinNX_6.2.0_V1.0.0_SDK](https://github.com/advantech-edge-ai/MIC-AI/wiki/MIC%E2%80%90713_OrinNX_6.2.0_V1.0.0_SDK) |
 | MIC-713(S)-OX3B2 | [MIC-713_8GB_OrinNX_6.2.0_V1.0.0_SDK] |
 | MIC-713(S)-ON3A1 | [M713ON_8G_OrinNano_6.2.0_V1.0.0_SDK] |
 | MIC-713(S)-ON2A1 | [MIC-713ON_OrinNano_6.2.0_V1.0.0_SDK] |
