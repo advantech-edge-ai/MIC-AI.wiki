@@ -17,7 +17,7 @@
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Welcome to Wiki for MIC AI Series](home#welcome-to-wiki-for-mic-ai-series)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What info can be found in the Wiki?](home#what-info-can-be-found-in-the-wiki?)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What info can be found in the Wiki?](home#what-info-can-be-found-in-the-wiki)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[BSP Support](home#bsp-support)<br>
 </details><!--               🟩🟩🟩 -->
 
