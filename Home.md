@@ -1,6 +1,6 @@
 <a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
-# <!--       🟥H1🟥-->Welcom to Wiki for MIC AI Series
+# <!--       🟥H1🟥-->Welcome to Wiki for MIC AI Series
 
 The Advantech MIC-AI series, based on NVIDIA Jetson, is the ideal choice for Edge AI applications. With high AI performanceand a fanlessdesign, it operates reliably in extreme temperatures ranging from -20°C to 70°C. Designed for video and vision AI applications, theMIC-AI seriesoffers various video input options and comes pre-validated with essential sensors, enabling AI developers to quickly integrate and adapt their solutions.
 
