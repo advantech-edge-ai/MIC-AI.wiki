@@ -14,10 +14,6 @@ To support diverse applications and use cases, the MIC-AI familyincludes:
 
 <img width="896px" src="./figm-00-01.jpeg" alt="Advantech MIC-AI Series">
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
-<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
-
 # <!--       🟥H1🟥-->What info can be found in the Wiki?
 
 #### <!--    🟥H4🟥--><u>BSP Support<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u>
@@ -26,7 +22,6 @@ Advantech MIC Edge AI series have its own carrier board design, so compatible BS
 We provided provided different BSP versions for each Model. Please help navigate and check the section, then find the version you need.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
