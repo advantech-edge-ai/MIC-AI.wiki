@@ -17,12 +17,12 @@
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
-<summary>&emsp;&ensp;&nbsp;<a href="#"><!-- HEAD -->Home</a>
+<summary>&emsp;&ensp;&nbsp;<a href="./Home.md"><!-- HEAD -->Home</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Welcom to Wiki for MIC Edge AI Series!](#welcome-to-wiki-for-mic-edge-ai-series!)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What info can be found in the Wiki?](#what-info-can-be-found-in-the-wiki?)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[BSP Support](#bsp-support)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Welcom to Wiki for MIC Edge AI Series!](./Home.md#welcome-to-wiki-for-mic-edge-ai-series!)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What info can be found in the Wiki?](./Home.md#what-info-can-be-found-in-the-wiki?)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[BSP Support](./Home.md#bsp-support)<br>
 </details><!--               🟩🟩🟩 -->
 
 <details><!-- [SECTION 01]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
