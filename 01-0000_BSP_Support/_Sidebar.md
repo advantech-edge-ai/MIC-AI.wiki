@@ -13,12 +13,12 @@
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <details><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
-<summary>&emsp;&ensp;&nbsp;<a href="home"><!-- HEAD -->Home</a>
+<summary>&emsp;&ensp;&nbsp;<a href="Home"><!-- HEAD -->Home</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Welcome to Wiki for MIC AI Series](#welcome-to-wiki-for-mic-ai-series)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What info can be found in the Wiki?](#what-info-can-be-found-in-the-wiki?)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[BSP Support](#bsp-support)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Welcome to Wiki for MIC AI Series](home#welcome-to-wiki-for-mic-ai-series)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What info can be found in the Wiki?](home#what-info-can-be-found-in-the-wiki?)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[BSP Support](home#bsp-support)<br>
 </details><!--               🟩🟩🟩 -->
 
 <details open><!-- [SECTION 01]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
