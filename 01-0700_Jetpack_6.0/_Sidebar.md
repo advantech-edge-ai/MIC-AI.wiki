@@ -13,7 +13,7 @@
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <details><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
-<summary>&emsp;&ensp;&nbsp;<a href="#"><!-- HEAD -->Home</a>
+<summary>&emsp;&ensp;&nbsp;<a href="home"><!-- HEAD -->Home</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Welcom to Wiki for MIC Edge AI Series!](#welcome-to-wiki-for-mic-edge-ai-series!)<br>
