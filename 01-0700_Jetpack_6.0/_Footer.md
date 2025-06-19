@@ -1,0 +1,20 @@
+<table align="center"><tr><!-- NAVIGATION BAR -->
+        <td align="center"><a class="hlink" href="01.06-Jetpack_5.1.3-BSP">
+                <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
+        <td align="center"><a class="hlink" href="01.00-BSP-Support">
+                <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
+        <td align="center"><a class="hlink" href="Home">
+                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
+        <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
+        <td align="center"><a class="hlink" href="01.08-Jetpack_6.1-BSP">
+                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
+</tr></table><!-- END OF NAVIGATION BAR -->
+
+<!--- COLOPHON -->
+<p align="center"><strong><!-- NAME -->Advantech MIC-AI Series&nbsp;&mdash;&nbsp;<!-- COPYRGT -->Copyright &copy; 2025 Advantech<strong></p>
+
+<!--- LINKS AND LOCATION BADGE -->
+<p align="center">
+<!-- TOP   --><a href="#idtop">⬆️ Top</a>&nbsp;&emsp;&nbsp;|&nbsp;&emsp;
+<!-- ISP   --><a href="https://www.advantech.com/en/products/ai-computer-systems/sub_965e4edb-fb98-429e-89ed-9a0a8435a7be">AI Computer Systems</a>&nbsp;&emsp;&nbsp;|&nbsp;&emsp;
+<!-- REPO  --><a href="https://github.com/advantech-edge-ai/MIC-AI/">Main Repository</a></p>
