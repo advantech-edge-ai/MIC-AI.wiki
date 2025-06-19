@@ -22,7 +22,6 @@
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Welcome to Wiki for MIC AI Series](home#welcome-to-wiki-for-mic-ai-series)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What info can be found in the Wiki?](home#what-info-can-be-found-in-the-wiki)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[BSP Support](home#bsp-support)<br>
 </details><!--               🟩🟩🟩 -->
 
 <details open><!-- [SECTION 01]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
@@ -37,8 +36,7 @@
 &emsp;&ensp;&hairsp;[1.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack 5.1.3 BSP](01.06-Jetpack_5.1.3-BSP#16jetpack-513-bsp)<br>
 &emsp;&ensp;&hairsp;[1.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack 6.0 BSP](01.07-Jetpack_6.0-BSP#17jetpack-60-bsp)<br>
 &emsp;&ensp;&hairsp;[1.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack 6.1 BSP](01.08-Jetpack_6.1-BSP#18jetpack-61-bsp)<br>
-&emsp;&ensp;&hairsp;[1.9&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack 6.2 BSP](01.09-Jetpack_6.2-BSP#19jetpack-62-bsp)<br>
-</details><!--               🟩🟩🟩 -->
+&emsp;&ensp;&hairsp;[1.9&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack 6.2 BSP](01.09-Jetpack_6.2-BSP#19jetpack-62-bsp)<br></details><!--               🟩🟩🟩 -->
 
 <table align="center"><tr><!-- END OF PAGE -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
