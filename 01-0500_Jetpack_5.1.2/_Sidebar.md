@@ -12,13 +12,13 @@
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
-<details><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
-<summary>&emsp;&ensp;&nbsp;<a href="home"><!-- HEAD -->Home</a>
+<details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
+<summary>&emsp;&ensp;&nbsp;<a href="Home"><!-- HEAD -->Home</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Welcom to Wiki for MIC Edge AI Series!](#welcome-to-wiki-for-mic-edge-ai-series!)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What info can be found in the Wiki?](#what-info-can-be-found-in-the-wiki?)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[BSP Support](#bsp-support)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Welcome to Wiki for MIC AI Series](home#welcome-to-wiki-for-mic-ai-series)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What info can be found in the Wiki?](home#what-info-can-be-found-in-the-wiki)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[BSP Support](home#bsp-support)<br>
 </details><!--               🟩🟩🟩 -->
 
 <details open><!-- [SECTION 01]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
@@ -26,7 +26,7 @@
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;&hairsp;[1.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;What's Jetpack BSP?](01.00-BSP-Support#11what's-jetpack-bsp?)<br>
-&emsp;&ensp;&hairsp;[1.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;What can be found in Advantech BSP folder?](01.00-BSP-Support#12what-can-be-found-in-advantech-bsp-folder?)<br>
+&emsp;&ensp;&hairsp;[1.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;What can be found in BSP folder?](01.00-BSP-Support#12what-can-be-found-in-bsp-folder?)<br>
 &emsp;&ensp;&hairsp;[1.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack BSP installation concept](01.00-BSP-Support#13jetpack-bsp-installation-concept)<br>
 &emsp;&ensp;&hairsp;[1.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Support Jetpack Version](01.00-BSP-Support#14support-jetpack-version)<br>
 &emsp;&ensp;&hairsp;[1.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack 5.1.2 BSP](01.05-Jetpack-5.1.2-BSP#15jetpack-512-bsp)<br>
