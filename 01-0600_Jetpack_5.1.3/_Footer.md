@@ -2,7 +2,7 @@
         <td align="center"><a class="hlink" href="01.05-Jetpack-5.1.2-BSP">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><a class="hlink" href="Home">
-                        <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
+                <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
