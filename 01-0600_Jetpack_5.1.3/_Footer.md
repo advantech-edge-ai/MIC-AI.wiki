@@ -5,7 +5,8 @@
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
-        <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
+        <td align="center"><a class="hlink" href="02.00-DIO_Support">
+                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><a class="hlink" href="01.07-Jetpack_6.0-BSP">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->

@@ -21,7 +21,12 @@ To support diverse applications and use cases, the MIC-AI family includes:
 Advantech MIC Edge AI series have its own carrier board design, so compatible BSP installed to each MIC Edge AI product is necessary.
 We provided provided different BSP versions for each Model. Please help navigate and check the section, then find the version you need.
 
+**I/O Function Support**
+
+Advantech MIC Edge AI products are equipped with various hardware interfaces to support diverse applications. To assist with development, detailed procedures for testing and validating these I/O functions are often required. We provide detailed guides, including SOPs and sample code, for various hardware functions and models. Please help navigate and check the section, then find the guide you need.
+
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+ 

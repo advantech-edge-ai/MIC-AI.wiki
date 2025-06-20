@@ -7,7 +7,8 @@
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
-        <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
+        <td align="center"><a class="hlink" href="02.00-DIO_Support">
+                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><a class="hlink" href="01.08-Jetpack_6.1-BSP">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
@@ -24,8 +25,8 @@
 <summary><a href="01.00-BSP-Support">1<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->BSP Support</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;&hairsp;[1.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;What's Jetpack BSP?](01.00-BSP-Support#11what's-jetpack-bsp?)<br>
-&emsp;&ensp;&hairsp;[1.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;What can be found in BSP folder?](01.00-BSP-Support#12what-can-be-found-in-bsp-folder?)<br>
+&emsp;&ensp;&hairsp;[1.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;What's Jetpack BSP?](01.00-BSP-Support#11what's-jetpack-bsp)<br>
+&emsp;&ensp;&hairsp;[1.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;What can be found in BSP folder?](01.00-BSP-Support#12what-can-be-found-in-bsp-folder)<br>
 &emsp;&ensp;&hairsp;[1.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack BSP installation concept](01.00-BSP-Support#13jetpack-bsp-installation-concept)<br>
 &emsp;&ensp;&hairsp;[1.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Support Jetpack Version](01.00-BSP-Support#14support-jetpack-version)<br>
 &emsp;&ensp;&hairsp;[1.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack 5.1.2 BSP](01.05-Jetpack-5.1.2-BSP#15jetpack-512-bsp)<br>
@@ -33,6 +34,17 @@
 &emsp;&ensp;&hairsp;[1.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack 6.0 BSP](01.07-Jetpack_6.0-BSP#17jetpack-60-bsp)<br>
 &emsp;&ensp;&hairsp;[1.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack 6.1 BSP](01.08-Jetpack_6.1-BSP#18jetpack-61-bsp)<br>
 &emsp;&ensp;&hairsp;[1.9&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack 6.2 BSP](01.09-Jetpack_6.2-BSP#19jetpack-62-bsp)<br></details><!--               🟩🟩🟩 -->
+
+<details open><!-- [SECTION 02]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="02.00-DIO_Support">2<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->I/O Function Support</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[2.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Locating the Correct Package](02.00-DIO_Support#21locating-the-correct-package)<br>
+&emsp;&ensp;&hairsp;[2.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;The Test Utility](02.00-DIO_Support#22the-test-utility)<br>
+&emsp;&ensp;&hairsp;[2.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;The Guide is Key](02.00-DIO_Support#23the-guide-is-key)<br>
+&emsp;&ensp;&hairsp;[2.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Support Models](02.00-DIO_Support#24support-models)<br>
+&emsp;&ensp;&hairsp;[2.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-713(S)](02.05-02.05-MIC-713(S)-DIO)<br>
+</details><!--               🟩🟩🟩 -->
 
 <table align="center"><tr><!-- END OF PAGE -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
