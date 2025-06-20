@@ -43,7 +43,8 @@
 &emsp;&ensp;&hairsp;[2.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;The Test Utility](02.00-DIO_Support#22the-test-utility)<br>
 &emsp;&ensp;&hairsp;[2.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;The Guide is Key](02.00-DIO_Support#23the-guide-is-key)<br>
 &emsp;&ensp;&hairsp;[2.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Support Models](02.00-DIO_Support#24support-models)<br>
-&emsp;&ensp;&hairsp;[2.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-713(S)](02.05-02.05-MIC-713(S)-DIO)<br>
+&emsp;&ensp;&hairsp;[2.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Support Models](02.00-DIO_Support#24support-models)<br>
+&emsp;&ensp;&hairsp;[2.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-713(S)](02.05-MIC-713(S)-DIO)<br>
 </details><!--               🟩🟩🟩 -->
 
 <table align="center"><tr><!-- END OF PAGE -->
