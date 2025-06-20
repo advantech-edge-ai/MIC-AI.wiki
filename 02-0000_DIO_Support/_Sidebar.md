@@ -24,7 +24,7 @@
 <summary><a href="01.00-BSP-Support">1<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->BSP Support</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;&hairsp;[1.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;What's Jetpack BSP?](01.00-BSP-Support#11what's-jetpack-bsp)<br>
+&emsp;&ensp;&hairsp;[1.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;What's Jetpack BSP?](01.00-BSP-Support#11whats-jetpack-bsp)<br>
 &emsp;&ensp;&hairsp;[1.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;What can be found in BSP folder?](01.00-BSP-Support#12what-can-be-found-in-bsp-folder)<br>
 &emsp;&ensp;&hairsp;[1.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack BSP installation concept](01.00-BSP-Support#13jetpack-bsp-installation-concept)<br>
 &emsp;&ensp;&hairsp;[1.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Support Jetpack Version](01.00-BSP-Support#14support-jetpack-version)<br>
