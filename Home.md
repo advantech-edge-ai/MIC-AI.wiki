@@ -25,6 +25,10 @@ We provided provided different BSP versions for each Model. Please help navigate
 
 Advantech MIC Edge AI products are equipped with various hardware interfaces to support diverse applications. To assist with development, detailed procedures for testing and validating these I/O functions are often required. We provide detailed guides, including SOPs and sample code, for various hardware functions and models. Please help navigate and check the section, then find the guide you need.
 
+**FAQ**
+
+This section answers the most common questions about the Advantech MIC-AI series, covering a wide range of general and technical topics. We recommend checking FAQ first to find a quick solution to your query.
+
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
