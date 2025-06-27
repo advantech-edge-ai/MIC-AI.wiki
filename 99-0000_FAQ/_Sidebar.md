@@ -1,10 +1,8 @@
 ### Wiki contents
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
-        <td align="center"><a class="hlink" href="02.00-DIO_Support">
-                <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
-        <td align="center"><a class="hlink" href="01.00-BSP-Support">
-                <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
+        <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
+        <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
@@ -43,6 +41,10 @@
 &emsp;&ensp;&hairsp;[2.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Support Models](02.00-DIO_Support#24support-models)<br>
 &emsp;&ensp;&hairsp;[2.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-713(S)](02.05-MIC-713(S)-DIO)<br>
 </details><!--               🟩🟩🟩 -->
+
+<details open><!-- FAQ      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
+<summary>&emsp;&ensp;&nbsp;<a href="99.00-FAQ"><!-- HEAD -->FAQ</a>
+</summary><!-- BLANK LINE BELOW -->
 
 <table align="center"><tr><!-- END OF PAGE -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
