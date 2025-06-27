@@ -49,6 +49,12 @@
 &emsp;&ensp;&hairsp;[2.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-713(S)](02.05-MIC-713(S)-DIO)<br>
 </details><!--               🟩🟩🟩 -->
 
+<details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
+<summary>&emsp;&ensp;&nbsp;<a href="99-0000_FAQ/99.00-FAQ.md"><!-- HEAD -->FAQ</a>
+</summary><!-- BLANK LINE BELOW -->
+
+</details><!--               🟩🟩🟩 -->
+
 <table align="center"><tr><!-- END OF PAGE -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
 </tr></table>
