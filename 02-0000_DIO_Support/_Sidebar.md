@@ -8,7 +8,7 @@
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
-        <td align="center"><a class="hlink" href="02.05-MIC-713(S)-DIO">
+        <td align="center"><a class="hlink" href="02.05-MIC-713(S)">
                         <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
