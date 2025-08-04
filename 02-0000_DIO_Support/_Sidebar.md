@@ -43,8 +43,8 @@
 &emsp;&ensp;&hairsp;[2.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;The Guide is Key](02.00-DIO_Support#23the-guide-is-key)<br>
 &emsp;&ensp;&hairsp;[2.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Support Models](02.00-DIO_Support#24support-models)<br>
 &emsp;&ensp;&hairsp;[2.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-713(S)](02.05-MIC-713(S))<br>
+&emsp;&ensp;&hairsp;[2.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-733](02.06-MIC-733)<br>
 </details><!--               🟩🟩🟩 -->
-
 <details open><!-- FAQ      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
 <summary>&emsp;&ensp;&nbsp;<a href="99.00-FAQ"><!-- HEAD -->FAQ</a>
 </summary><!-- BLANK LINE BELOW -->
