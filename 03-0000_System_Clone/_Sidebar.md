@@ -10,6 +10,7 @@
         <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
         <td align="center"><a class="hlink" href="03.05-MIC-733">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
+</tr></table><!-- END OF NAVIGATION BAR -->
 
 <details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
 <summary>&emsp;&ensp;&nbsp;<a href="Home"><!-- HEAD -->Home</a>
