@@ -25,6 +25,10 @@ We provided provided different BSP versions for each Model. Please help navigate
 
 Advantech MIC Edge AI products are equipped with various hardware interfaces to support diverse applications. To assist with development, detailed procedures for testing and validating these I/O functions are often required. We provide detailed guides, including SOPs and sample code, for various hardware functions and models. Please help navigate and check the section, then find the guide you need.
 
+**[System Clone](03.00-System_Clone)**
+
+This section provides a step-by-step guide on how to clone the entire operating system from a master device and deploy it to other units. This is particularly useful for mass production and deployment scenarios.
+
 **[FAQ](99.00-FAQ)**
 
 This section answers the most common questions about the Advantech MIC-AI series, covering a wide range of general and technical topics. We recommend checking FAQ first to find a quick solution to your query.
