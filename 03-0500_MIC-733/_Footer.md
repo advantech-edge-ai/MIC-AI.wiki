@@ -1,7 +1,7 @@
 <table align="center"><tr><!-- NAVIGATION BAR -->
-        <td align="center"><a class="hlink" href="02.05-MIC-713(S)">
+        <td align="center"><a class="hlink" href="03.00-System_Clone">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
-        <td align="center"><a class="hlink" href="01.00-BSP-Support">
+        <td align="center"><a class="hlink" href="02.00-DIO_Support">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>

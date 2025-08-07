@@ -8,8 +8,8 @@
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
-        <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
-</tr></table><!-- END OF NAVIGATION BAR -->
+        <td align="center"><a class="hlink" href="03.05-MIC-733">
+                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 
 <details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
 <summary>&emsp;&ensp;&nbsp;<a href="Home"><!-- HEAD -->Home</a>
@@ -49,10 +49,11 @@
 <summary><a href="03.00-System_Clone">2<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->System Clone</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;&hairsp;[3.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Locating the Correct Package](03.00-System_Clone#31introduction)<br>
-&emsp;&ensp;&hairsp;[3.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;The Test Utility](03.00-System_Clone#32general-procedure)<br>
-&emsp;&ensp;&hairsp;[3.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;The Guide is Key](03.00-System_Clone#33prerequisites)<br>
+&emsp;&ensp;&hairsp;[3.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Introduction](03.00-System_Clone#31introduction)<br>
+&emsp;&ensp;&hairsp;[3.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;General Procedure](03.00-System_Clone#32general-procedure)<br>
+&emsp;&ensp;&hairsp;[3.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Prerequisties](03.00-System_Clone#33prerequisites)<br>
 &emsp;&ensp;&hairsp;[3.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Support Models](03.00-System_Clone#34support-models)<br>
+&emsp;&ensp;&hairsp;[3.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-733](03.05-MIC-733)<br>
 </details><!--               🟩🟩🟩 -->
 
 <details open><!-- FAQ      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
