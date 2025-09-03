@@ -31,7 +31,9 @@ This section provides a step-by-step guide on how to clone the entire operating 
 
 **[FAQ](99.00-FAQ)**
 
-This section answers the most common questions about the Advantech MIC-AI series, covering a wide range of general and technical topics. We recommend checking FAQ first to find a quick solution to your query.
+This section answers the most common questions about the Advantech MIC-AI series, covering a wide range of general and technical topics. We recommend checking FAQ first to find a quick solution to your query. You can easily use the search bar under Pages in the top of navigation sidebar to search for your questions.
+
+<img width="896px" src="./figm-00-02.png" alt="FAQ Search Bar">
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
