@@ -6,7 +6,7 @@
         <td align="center"><a class="hlink" href="02.00-DIO_Support">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><a class="hlink" href="Home">
-                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
+                <img height="30px" src="https://www.svgrepo.com/show/332719/home.svg" alt="Home" title="Home"></a></td>
         <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
         <td align="center"><a class="hlink" href="03.05-MIC-733">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>

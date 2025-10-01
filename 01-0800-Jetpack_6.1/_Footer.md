@@ -4,7 +4,7 @@
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><a class="hlink" href="Home">
-                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
+                <img height="30px" src="https://www.svgrepo.com/show/332719/home.svg" alt="Home" title="Home"></a></td>
         <td align="center"><a class="hlink" href="02.00-DIO_Support">
                 <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><a class="hlink" href="01.09-Jetpack_6.2-BSP">
