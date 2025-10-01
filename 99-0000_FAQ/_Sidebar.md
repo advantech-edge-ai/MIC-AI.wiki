@@ -1,12 +1,12 @@
 ### Wiki contents
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
-        <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
-        <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
+        <td align="center"><img height="30px" src="https://www.svgrepo.com/show/450662/blank.svg"></td>
+        <td align="center"><img height="30px" src="https://www.svgrepo.com/show/450662/blank.svg"></td>
         <td align="center"><a class="hlink" href="Home">
-                <img height="30px" src="https://www.svgrepo.com/show/505902/home-1.svg" alt="Home" title="Home"></a></td>
-        <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
-        <td align="center"><img height="30px" src="https://psop.uk/wi-b"></td>
+                <img height="30px" src="https://www.svgrepo.com/show/355660/home-1-solid.svg" alt="Home" title="Home"></a></td>
+        <td align="center"><img height="30px" src="https://www.svgrepo.com/show/450662/blank.svg"></td>
+        <td align="center"><img height="30px" src="https://www.svgrepo.com/show/450662/blank.svg"></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
