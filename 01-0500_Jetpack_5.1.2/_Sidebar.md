@@ -8,7 +8,7 @@
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://www.svgrepo.com/show/332719/home.svg" alt="Home" title="Home"></a></td>
         <td align="center"><a class="hlink" href="02.00-DIO_Support">
-                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
+                <img height="30px" src="https://www.svgrepo.com/show/332683/down-circle.svg" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><a class="hlink" href="01.06-Jetpack_5.1.3-BSP">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
