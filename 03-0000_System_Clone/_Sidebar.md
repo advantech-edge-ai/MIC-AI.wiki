@@ -55,6 +55,7 @@
 &emsp;&ensp;&hairsp;[3.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Prerequisties](03.00-System_Clone#33prerequisites)<br>
 &emsp;&ensp;&hairsp;[3.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Support Storage Formats](03.00-System_Clone#34support-storage-formats)<br>
 &emsp;&ensp;&hairsp;[3.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;eMMC](03.05-eMMC)<br>
+&emsp;&ensp;&hairsp;[3.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;NVMe](03.06-NVMe)<br>
 </details><!--               🟩🟩🟩 -->
 
 <details open><!-- FAQ      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
