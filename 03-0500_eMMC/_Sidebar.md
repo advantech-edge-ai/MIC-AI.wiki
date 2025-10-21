@@ -8,7 +8,8 @@
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://www.svgrepo.com/show/355660/home-1-solid.svg" alt="Home" title="Home"></a></td>
         <td align="center"><img height="30px" src="https://www.svgrepo.com/show/450662/blank.svg"></td>
-        <td align="center"><img height="30px" src="https://www.svgrepo.com/show/450662/blank.svg"></td>
+        <td align="center"><a class="hlink" href="03.06-NVMe">
+                <img height="30px" src="https://www.svgrepo.com/show/355627/arrow-right-solid.svg" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->

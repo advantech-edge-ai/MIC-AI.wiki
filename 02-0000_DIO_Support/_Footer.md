@@ -8,7 +8,7 @@
         <td align="center"><a class="hlink" href="03.00-System_Clone">
                 <img height="30px" src="https://www.svgrepo.com/show/355622/arrow-down-solid.svg" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><a class="hlink" href="02.05-MIC-713(S)">
-                        <img height="30px" src="https://www.svgrepo.com/show/355627/arrow-right-solid.svg" alt="Next page" title="Next page"></a></td>
+                <img height="30px" src="https://www.svgrepo.com/show/355627/arrow-right-solid.svg" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <!--- COLOPHON -->
