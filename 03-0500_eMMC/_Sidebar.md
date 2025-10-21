@@ -53,7 +53,7 @@
 &emsp;&ensp;&hairsp;[3.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;General Procedure](03.00-System_Clone#32general-procedure)<br>
 &emsp;&ensp;&hairsp;[3.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Prerequisties](03.00-System_Clone#33prerequisites)<br>
 &emsp;&ensp;&hairsp;[3.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Support Storage Formats](03.00-System_Clone#34support-storage-formats)<br>
-&emsp;&ensp;&hairsp;[3.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-733](03.05-MIC-733)<br>
+&emsp;&ensp;&hairsp;[3.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;eMMC](03.05-eMMC)<br>
 </details><!--               🟩🟩🟩 -->
 
 <details open><!-- FAQ      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
