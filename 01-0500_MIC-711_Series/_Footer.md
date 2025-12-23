@@ -7,7 +7,7 @@
                 <img height="30px" src="https://www.svgrepo.com/show/355660/home-1-solid.svg" alt="Home" title="Home"></a></td>
         <td align="center"><a class="hlink" href="02.00-DIO_Support">
                 <img height="30px" src="https://www.svgrepo.com/show/355622/arrow-down-solid.svg" alt="Next chapter" title="Next chapter"></a></td>
-        <td align="center"><a class="hlink" href="01.06-Jetpack_5.1.3-BSP">
+        <td align="center"><a class="hlink" href="01.06-MIC-713-BSP">
                 <img height="30px" src="https://www.svgrepo.com/show/355627/arrow-right-solid.svg" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
