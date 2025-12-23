@@ -1,5 +1,5 @@
 <table align="center"><tr><!-- NAVIGATION BAR -->
-        <td align="center"><a class="hlink" href="01.08-Jetpack_6.1-BSP">
+        <td align="center"><a class="hlink" href="01.08-MIC-733-BSP">
                 <img height="30px" src="https://www.svgrepo.com/show/355625/arrow-left-solid.svg" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://www.svgrepo.com/show/355628/arrow-up-solid.svg" alt="Previous chapter" title="Previous chapter"></a></td>
