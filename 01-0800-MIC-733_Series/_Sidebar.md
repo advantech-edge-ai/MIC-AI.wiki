@@ -9,7 +9,7 @@
                 <img height="30px" src="https://www.svgrepo.com/show/355660/home-1-solid.svg" alt="Home" title="Home"></a></td>
         <td align="center"><a class="hlink" href="02.00-DIO_Support">
                 <img height="30px" src="https://www.svgrepo.com/show/355622/arrow-down-solid.svg" alt="Next chapter" title="Next chapter"></a></td>
-        <td align="center"><a class="hlink" href="01.09-Jetpack_6.2-BSP">
+        <td align="center"><a class="hlink" href="01.09-MIC-743-BSP">
                 <img height="30px" src="https://www.svgrepo.com/show/355627/arrow-right-solid.svg" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
@@ -33,7 +33,7 @@
 &emsp;&ensp;&hairsp;[1.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-713 Series BSP](01.06-MIC-713-BSP#16mic-713-series-bsp)<br>
 &emsp;&ensp;&hairsp;[1.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-732 Series BSP](01.07-MIC-732-BSP#17mic-732-series-bsp)<br>
 &emsp;&ensp;&hairsp;[1.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-733 Series BSP](01.08-MIC-733-BSP#18mic-733-series-bsp)<br>
-&emsp;&ensp;&hairsp;[1.9&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Jetpack 6.2 BSP](01.09-Jetpack_6.2-BSP#19jetpack-62-bsp)<br></details><!--               🟩🟩🟩 -->
+&emsp;&ensp;&hairsp;[1.9&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;MIC-743 Series BSP](01.09-MIC-743-BSP#19mic-743-series-bsp)<br></details><!--               🟩🟩🟩 -->
 
 <details open><!-- [SECTION 02]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="02.00-DIO_Support">2<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->I/O Function Support</a>
