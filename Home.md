@@ -19,7 +19,7 @@ To support diverse applications and use cases, the MIC-AI family includes:
 **[BSP Support](01.00-BSP-Support)**
 
 Advantech MIC Edge AI series have its own carrier board design, so compatible BSP installed to each MIC Edge AI product is necessary.
-We provided provided different BSP versions for each Model. Please help navigate and check the section, then find the version you need.
+We provided different BSP versions for each Model. Please help navigate and check the section, then find the Model you need.
 
 **[I/O Function Support](02.00-DIO_Support)**
 
