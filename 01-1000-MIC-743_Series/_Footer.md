@@ -1,5 +1,5 @@
 <table align="center"><tr><!-- NAVIGATION BAR -->
-        <td align="center"><a class="hlink" href="01.08-MIC-733-BSP">
+        <td align="center"><a class="hlink" href="01.09-MIC-742-BSP">
                 <img height="30px" src="https://www.svgrepo.com/show/355625/arrow-left-solid.svg" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><a class="hlink" href="Home">
                 <img height="30px" src="https://www.svgrepo.com/show/355628/arrow-up-solid.svg" alt="Previous chapter" title="Previous chapter"></a></td>
@@ -7,7 +7,7 @@
                 <img height="30px" src="https://www.svgrepo.com/show/355660/home-1-solid.svg" alt="Home" title="Home"></a></td>
         <td align="center"><a class="hlink" href="02.00-DIO_Support">
                 <img height="30px" src="https://www.svgrepo.com/show/355622/arrow-down-solid.svg" alt="Next chapter" title="Next chapter"></a></td>
-        <td align="center"><a class="hlink" href="01.10-MIC-710-BSP">
+        <td align="center"><a class="hlink" href="01.11-MIC-710-BSP">
                 <img height="30px" src="https://www.svgrepo.com/show/355627/arrow-right-solid.svg" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
