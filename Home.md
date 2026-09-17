@@ -29,11 +29,9 @@ Advantech MIC Edge AI products are equipped with various hardware interfaces to 
 
 This section provides a step-by-step guide on how to clone the entire operating system from a master device and deploy it to other units. This is particularly useful for mass production and deployment scenarios.
 
-**[FAQ](99.00-FAQ)**
+**[FAQ](https://github.com/advantech-edge-ai/MIC-AI/issues?q=is%3Aissue+label%3AFAQ)**
 
-This section answers the most common questions about the Advantech MIC-AI series, covering a wide range of general and technical topics. We recommend checking FAQ first to find a quick solution to your query. You can easily use the search bar under Pages in the top of navigation sidebar to search for your questions.
-
-<img width="896px" src="./figm-00-02.png" alt="FAQ Search Bar">
+Frequently asked questions about the Advantech MIC-AI series are now tracked as GitHub Issues with the `FAQ` label. Check there first to find a quick solution to your query, or use GitHub's search to look up keywords.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->

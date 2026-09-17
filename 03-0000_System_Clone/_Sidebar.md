@@ -65,10 +65,6 @@
 &emsp;&ensp;&hairsp;[3.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;NVMe](03.06-NVMe)<br>
 </details><!--               🟩🟩🟩 -->
 
-<details open><!-- FAQ      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
-<summary>&emsp;&ensp;&nbsp;<a href="99.00-FAQ"><!-- HEAD -->FAQ</a>
-</summary><!-- BLANK LINE BELOW -->
-
 <table align="center"><tr><!-- END OF PAGE -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
 </tr></table>
